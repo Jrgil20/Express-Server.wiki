@@ -4,7 +4,7 @@ Sistema de inicio de sesión básico utilizando HTML, CSS y JavaScript con Expre
 pasos generales:
 
 1. **Crea el servidor con Express.js**
-   - Inicializa un nuevo proyecto de Node.js.
+   - [Inicializa un nuevo proyecto node.js](/inicializa-nuevo-proyecto-node.js)
    - Instala Express.js.
    - Crea un nuevo archivo de servidor, por ejemplo, `server.js`.
    - En este archivo, importa Express y configura un servidor básico.
