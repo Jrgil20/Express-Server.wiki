@@ -1,6 +1,5 @@
 Welcome to the animated-parakeet wiki!
-
-Sistema de inicio de sesión básico utilizando HTML, CSS y JavaScript con Express.js en el lado del servidor. 
+ JavaScript con Express.js en el lado del servidor. 
 pasos generales:
 
 1. **Crea el servidor con Express.js**
