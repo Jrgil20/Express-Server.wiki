@@ -7,7 +7,7 @@ pasos generales:
    - [Inicializa un nuevo proyecto node.js](/Jrgil20/animated-parakeet/wiki/inicializa-nuevo-proyecto-node.js)
    - [Instala Express.js.](https://github.com/Jrgil20/animated-parakeet/wiki/instalar-Express.js)
    - Crea un nuevo archivo de servidor, [por ejemplo](https://github.com/Jrgil20/animated-parakeet/wiki/Archivo-Server.js), `server.js`.
-   - [En este archivo(https://github.com/Jrgil20/animated-parakeet/wiki/server.js), importa Express y configura un servidor básico.
+   - [En este archivo](https://github.com/Jrgil20/animated-parakeet/wiki/server.js), importa Express y configura un servidor básico.
 
 2. **Crea las rutas de inicio de sesión y registro**
    - Crea una ruta POST para el registro (`/register`).
