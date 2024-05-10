@@ -5,7 +5,7 @@ pasos generales:
 
 1. **Crea el servidor con Express.js**
    - [Inicializa un nuevo proyecto node.js](/Jrgil20/animated-parakeet/wiki/inicializa-nuevo-proyecto-node.js)
-   - Instala Express.js.
+   - [Instala Express.js.](https://github.com/Jrgil20/animated-parakeet/wiki/instalar-Express.js)
    - Crea un nuevo archivo de servidor, por ejemplo, `server.js`.
    - En este archivo, importa Express y configura un servidor básico.
 
